@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "subwaycli"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "typer",
+    "rich",
+    "gtfs-realtime-bindings",
+    "requests",
+    "python-dotenv",
+]
+
+[project.scripts]
+subwaycli = "subwaycli.main:app"
